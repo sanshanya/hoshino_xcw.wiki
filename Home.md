@@ -1,4 +1,33 @@
 Welcome to the hoshino_xcw wiki!
 
 ***
-这里将会写xcw的部署的详细过程.
+## 为什么是xcw? 
+本bot在酷Q时代拥有诸多以xcw表情包和语音包为特色的词库和相关插件,尽管酷Q倒了后这些功能部分暂时无法复现,但是xcwbot还活着,并且随着PCRBOT社区的发展,功能愈发多样化,娱乐性和实用性有了很大提升.
+
+
+***
+
+
+## 以下便是是xcwbot的部署的详细过程.
+***
+### 前情提要:
+和xcw一键包不同,本xcw包并不追求极致的一键,而是在部署过程中教会新人基本的环境配置和git的使用,以及hoshino插件的基本安装方法,过程尽量简单,但也同时提供了相对而言不用动脑子的整合包.  
+
+如果实在**无法理解**本bot的部署方法 
+
+建议移步现存的xcw一键包https://github.com/RincoAsuli/xcwbot-installer  
+或者一键包官方https://github.com/wlt233/Encrypt-xcw-installer和https://github.com/pcrbot/xcwbot-installer
+
+当然也可以找我代搭或付费咨询  
+**地址**:https://afdian.net/@sanshanya
+
+### 
+***
+
+
+***
+## WINDOWS
+### 你需要准备的东西有:  
+
+
+未完待续...
