@@ -24,10 +24,10 @@ xcw.rar(本体整合包)
 ```
 C
  └── hoshino
-      └── hoshino
-      |        └── config
-      |        ├── log          
-      |        └── ......         
+      |     └── hoshino
+      |              └── config
+      |              ├── log          
+      |              └── ......         
       |
       ├── miraiGO
       ├── res
