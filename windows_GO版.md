@@ -22,17 +22,17 @@ xcw.rar(本体整合包)
 ### **第三步**  
 将xcw包解压并放在C盘根目录,下面是目录结构示意图
 ```
-C
- └── hoshino
-      |     └── hoshino
-      |              └── config
-      |              ├── log          
-      |              └── ......         
-      |
-      ├── miraiGO
-      ├── res
-      ├── 装依赖
-      └── ......
+xcw
+  └── hoshino
+  |     └── hoshino
+  |              └── config
+  |              ├── log          
+  |              └── ......         
+  |
+  ├── miraiGO
+  ├── res
+  ├── 装依赖
+  └── ......
 ```
 
 ***
