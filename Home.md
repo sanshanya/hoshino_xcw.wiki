@@ -33,14 +33,22 @@ Welcome to the hoshino_xcw wiki!
 1款1核2G1M以上规格的服务器  
 拥有公网ip的电脑  
 能够完成内网穿透的电脑  
+
+
 **准备二(必须)**  
 基本的复制粘贴的知识  
 基本的阅读理解能力  
 举一反三的能力  
-**准备三(可选)**  
-少量RMB,便于看不懂付费咨询我
 
-那么我们正式开始
+
+**准备三(可选)**  
+少量RMB,便于看不懂付费咨询我  
+
+
+
+**那么我们正式开始**
+
+
 以下是windows的建议教程:  
 **GO版**: https://github.com/sanshanya/hoshino_xcw/wiki/windows_GO%E7%89%88  
 **OK版**:  
