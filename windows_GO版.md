@@ -1,4 +1,4 @@
-## 准备工作 
+> ## 准备工作 
 ### **第一步**  
 下载[Releases](https://github.com/sanshanya/hoshino_xcw/releases)里的  
 basic.rar(环境包)  
@@ -37,7 +37,7 @@ C
 
 ***
 
-## 正式开始
+> ## 正式开始
 ### 配置cqhttp-go  
 **第一步**  
 右键使用notepad++编辑`config.json`,如图:  
@@ -160,7 +160,7 @@ C
 **至此,你的bot就成功启动了,快向你的bot发一句"在?",确认吧!**
 
 ***
-# hoshino进阶配置
+> # hoshino进阶配置
 
 
 未完待续...
