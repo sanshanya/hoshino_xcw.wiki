@@ -41,4 +41,8 @@ Welcome to the hoshino_xcw wiki!
 少量RMB,便于看不懂付费咨询我
 
 那么我们正式开始
+以下是windows的建议教程:  
+**GO版**: https://github.com/sanshanya/hoshino_xcw/wiki/windows_GO%E7%89%88  
+**OK版**:  
+**XQ版**:  
 未完待续...
