@@ -40,6 +40,7 @@ C
 > ## 正式开始
 ### 配置cqhttp-go  
 **第一步**  
+在`C:\XCW\miraiGO`  
 右键使用notepad++编辑`config.json`,如图:  
 ![2](http://m1.027cgb.com/631148/%E5%9B%BE%E7%89%87/2222.png)  
 
