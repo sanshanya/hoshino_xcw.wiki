@@ -160,8 +160,8 @@ C
 **至此,你的bot就成功启动了,快向你的bot发一句"在?",确认吧!**
 
 ***
-> # hoshino进阶配置
-
+> # hoshino进阶配置  
+https://github.com/sanshanya/hoshino_xcw/wiki/hoshino_%E9%85%8D%E7%BD%AE%E8%AF%A6%E7%BB%86%E7%89%88  
 
 未完待续...
 
