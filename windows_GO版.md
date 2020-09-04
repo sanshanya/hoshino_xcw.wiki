@@ -1,6 +1,6 @@
 ## 准备工作 
 ### **第一步**  
-下载realses里的  
+下载[Releases](https://github.com/sanshanya/hoshino_xcw/releases)里的  
 basic.rar(环境包)  
 xcw.rar(本体整合包)  
 并解压后复制粘贴到你的服务器
