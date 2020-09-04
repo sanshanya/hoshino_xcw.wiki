@@ -49,7 +49,7 @@ Welcome to the hoshino_xcw wiki!
 **那么我们正式开始**
 
 
-以下是windows的建议教程:  
+以下是windows的部署教程:  
 **GO版**: https://github.com/sanshanya/hoshino_xcw/wiki/windows_GO%E7%89%88  
 **OK版**:  
 **XQ版**:  
