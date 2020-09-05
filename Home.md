@@ -33,7 +33,7 @@ Welcome to the hoshino_xcw wiki!
 1款1核2G1M以上规格的服务器  
 拥有公网ip的电脑  
 能够完成内网穿透的电脑  
-
+**PS:**如果没有就只能放弃yobot的web端,或者使用hoshino的会战管理.
 
 **准备二(必须)**  
 基本的复制粘贴的知识  
