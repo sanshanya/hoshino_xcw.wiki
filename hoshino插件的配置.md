@@ -27,7 +27,13 @@ B想关掉涩图插件,于是他去`C:\XCW\hoshino\hoshino\config`找到了`__bo
 
 
 ### shebot
-未完待续.....
+**注意:**本插件与`pcrdescguess`(猜人物)不兼容,请谨慎开启.  
+未完待续...  
+
+
+### acggov
+API_KEY 申请地址`https://www.acg-gov.com/account  `
+填入config里的`acggov.py  `
 
 
 
