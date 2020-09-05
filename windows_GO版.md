@@ -163,7 +163,7 @@ C
 
 ***
 > # hoshino部分插件的配置  
-https://github.com/sanshanya/hoshino_xcw/wiki/hoshino_%E9%85%8D%E7%BD%AE%E8%AF%A6%E7%BB%86%E7%89%88  
+https://github.com/sanshanya/hoshino_xcw/wiki/hoshino%E6%8F%92%E4%BB%B6%E7%9A%84%E9%85%8D%E7%BD%AE 
 
 未完待续...
 
