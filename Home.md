@@ -15,9 +15,8 @@ Welcome to the hoshino_xcw wiki!
 
 如果实在**无法理解**本bot的部署方法 
 
-建议移步现存的xcw一键包https://github.com/RincoAsuli/xcwbot-installer  
-或者一键包官方https://github.com/wlt233/Encrypt-xcw-installer  
-和https://github.com/pcrbot/xcwbot-installer
+**很可惜,小仓唯一键包privatel了**
+
 
 当然也可以找我代搭或付费咨询  
 **地址**:https://afdian.net/@sanshanya
