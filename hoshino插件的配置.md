@@ -32,8 +32,8 @@ B想关掉涩图插件,于是他去`C:\XCW\hoshino\hoshino\config`找到了`__bo
 
 
 ### acggov
-API_KEY 申请地址`https://www.acg-gov.com/account  `
-填入config里的`acggov.py  `
+API_KEY 申请地址`https://www.acg-gov.com/account  ` 
+填入setu_acggov的`config.py`  
 
 
 
