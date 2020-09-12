@@ -27,7 +27,7 @@ B想关掉涩图插件,于是他去`C:\XCW\hoshino\hoshino\config`找到了`__bo
 
 
 ### shebot
-**注意:**本插件与`pcrdescguess`(猜人物)不兼容,请谨慎开启.  
+
 未完待续...  
 
 
