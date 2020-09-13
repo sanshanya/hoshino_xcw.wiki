@@ -15,7 +15,7 @@ Welcome to the hoshino_xcw wiki!
 
 如果实在**无法理解**本bot的部署方法 
 
-**很可惜,小仓唯一键包privatel了**
+**很可惜,小仓唯一键包private了**
 
 
 当然也可以找我代搭或付费咨询  
