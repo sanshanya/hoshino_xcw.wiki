@@ -44,11 +44,7 @@ C
 > ## 正式开始
 ***
 
-### 修改ip(可选)
-打开`notepad++`  **→**  点击`搜索`  **→**  点击`在文件中查找`  **→**  点击`文件查找`  **→**  输入查找目标`333.33.33.33`,目录选择到xcw,替换成你的公网ip,并保存  
 
-
-***
 
 
 ### 配置cqhttp-go  
@@ -63,7 +59,7 @@ C
 这里是一个配置好了的例子(看不懂就直接照着改):  
 ![555](http://m1.027cgb.com/631148/%E5%9B%BE%E7%89%87/5555.png)  
 
-这是旧版的配置文件,新版有略微不同,只需更改图中的三个标注即可完成基本的配置  
+这是旧版的配置文件,新版有略微不同,只需更改账户密码即可,其余不懂就别动.
 此外请确定
 ```
 "ws_reverse_servers": [
@@ -98,14 +94,11 @@ C
 ```  
 #接下来是hoshino_xcw的专用配置，如果使用hoshino_xcw整合包请一定要修改
 
-NICKNAME = r'镜华|小仓唯|露娜|at,qq=2380695163'           # 设置bot的昵称，at，qq=xxxxxxxx处为bot的QQ号,呼叫昵称等同@bot
+NICKNAME = r'镜华|小仓唯|露娜|at,qq=2380695163'           # 修改bot的昵称，at，qq=xxxxxxxx处为bot的QQ号,呼叫昵称等同@bot
 IP = '333.33.33.3'                                      #修改为你的服务器ip
 public_address = '333.33.33.3:9222'                     #修改为你的服务器ip+端口
-IMAGE_PATH = "C:/XCW/miraiGO/data/images"                 #MiraiGO用这条
 
 #hoshino_xcw的专用配置结束
-```
-修改_bot_.py的以下内容之后,可以开启'ClanBattleReport','meme_web'等插件.  
 
 ***
 **第三步**
