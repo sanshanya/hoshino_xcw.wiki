@@ -15,7 +15,7 @@ Welcome to the hoshino_xcw wiki!
 
 如果实在**无法理解**本bot的部署方法 
 
-**很可惜,小仓唯一键包private了**
+**选择小仓唯一键包**https://github.com/pcrbot/xcwbot-installer/  
 
 
 当然也可以找我代搭或付费咨询  
