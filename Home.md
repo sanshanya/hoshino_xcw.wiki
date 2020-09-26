@@ -6,12 +6,12 @@ xcwbot是公主连结的QQ群聊机器人,基于[hoshino](https://github.com/Ice
 
 与xcw一键包不同,本xcw包并不追求极致的一键,而是在部署过程中教会新人基本的环境配置,以及hoshino插件的基本安装方法,过程尽量简单,同时也提供了相对而言不用动脑子的整合包.
 
-如果实在**无法理解**本bot的部署方法
+如果实在无法理解本bot的部署方法
 
 **选择小仓唯一键包**https://github.com/pcrbot/xcwbot-installer/
 
 当然也可以找我代搭或付费咨询
-**地址**:https://afdian.net/@sanshanya
+地址:https://afdian.net/@sanshanya
 
 ### 
 
@@ -20,7 +20,7 @@ xcwbot是公主连结的QQ群聊机器人,基于[hoshino](https://github.com/Ice
 **准备一**
 1款1核2G1M以上规格的服务器或同类产品
 
-**PS**:如果没有就只能放弃yobot的web端,或者使用hoshino的会战管理.
+PS:如果没有就只能放弃yobot的web端,或者使用hoshino的会战管理.
 
 **准备二**
 基本的复制粘贴的知识
@@ -34,8 +34,10 @@ xcwbot是公主连结的QQ群聊机器人,基于[hoshino](https://github.com/Ice
 
 **那么我们正式开始**
 
-以下是**windows**的部署流程:
-**GO版**: [部署流程](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程)
-**OK版**:
-**XQ版**:
-未完待续...
+以下是的部署流程:
+
+* GO版: [部署流程](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程)
+
+* OK版:
+
+* XQ版:
