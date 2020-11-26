@@ -20,20 +20,6 @@ B想关掉涩图插件,于是他去`C:\XCW\hoshino\hoshino\config`找到了`__bo
 # 部分插件的配置方法  
 **前情提要**:在xcw.rar的`__bot__.py`中,可以看到很多模块是被注释的,其中大部分模块被注释的原因是需要对模块进行再配置才能启用,配置方法被放在了对应的模块文件中,请阅读并配置后再开启,下面我会对其中一些模块的配置进行说明.
 
-### shebot_old
-1.修改`shebot_old/setu` 下`config.py`文件，设置r18/非r18/搜索的图存放文件夹。必须在框架文件夹下新建路径 例如`C:/XCW/miraiGO/data/images/r18_setu`,注意image后只能有一层目录----**使用releases中的文件为基础搭建的可无视第一点**  
-2.打开`shebot/setu/api.py` ，get_setu函数中找到apikey，修改为自己的apikey，申请网址为`https://api.lolicon.app`,请按网址说明去申请key  
-
-
-
-### shebot
-
-未完待续...  
-
-
-### acggov
-API_KEY 申请地址`https://www.acg-gov.com/account  ` 
-填入setu_acggov的`config.py`  
 
 
 
