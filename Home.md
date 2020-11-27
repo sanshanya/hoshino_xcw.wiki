@@ -3,7 +3,7 @@
 ------
 
 hoshino_xcw是公主连结的QQ群聊机器人,基于[hoshino](https://github.com/Ice-Cirno/HoshinoBot),[yobot](https://github.com/pcrbot/yobot)实现.
-另外：
+另外： 
 本仓库不是xcw一键包！  
 本仓库不是xcw一键包！  
 本仓库不是xcw一键包！   
