@@ -64,7 +64,8 @@ https://api.lolicon.app/#/setu?id=apikey
 
 acggov_api申请指南:
 
-去https://www.acg-gov.com/注册账号,并在用户中心找到
+去https://www.acg-gov.com/   
+注册账号,并在用户中心找到
 
 当你填写了这俩个apikey后此插件才能正式发挥作用,此插件的详细帮助请到对应文件夹翻看`readme.md`
 
