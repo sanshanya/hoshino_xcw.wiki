@@ -2,12 +2,12 @@
 
 在熟悉了hoshinobot的搭建后和初步使用后,你或许发现了在`_bot_.py`中有很多地方你并不了解或你并没有根据自己的实际情况进行修改,相信本篇能帮你了解基础的有关信息.
 
-##插件结构介绍
-HoshinoBot 内文件分布如下：
-
-/hoshino/modules 模块目录，每个文件夹是一组插件构成的模块
-/hoshino/config 配置目录，每个.py文件是同名模块的配置项
-/hoshino/modules/<my_module> 模块内容，每个文件或目录是一个 python 模块，*.py文件和目录下的__init__.py文件会被加载为模块插件
+## 插件结构介绍
+HoshinoBot 内文件分布如下：  
+> 
+> * /hoshino/modules 模块目录，每个文件夹是一组插件构成的模块
+> * /hoshino/config 配置目录，每个.py文件是同名模块的配置项
+> * /hoshino/modules/<my_module> 模块内容，每个文件或目录是一个 python 模块，*.py文件和目录下的__init__.py文件会被加载为模块插件
 
 
 ### 插件开关的方法
