@@ -8,3 +8,4 @@
 * [go-cqhttp](https://ishkong.github.io/go-cqhttp-docs/)
 * [更新流程](https://github.com/sanshanya/hoshino_xcw/wiki/更新流程)
 * [常见问题](https://github.com/sanshanya/hoshino_xcw/wiki/常见问题)
+* [拓展](https://github.com/sanshanya/hoshino_xcw/wiki/拓展)
