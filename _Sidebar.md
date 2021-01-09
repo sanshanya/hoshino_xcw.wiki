@@ -5,6 +5,6 @@
   * [配置hoshino](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#配置go-cqhttp)
   * [启动方法](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#启动方法)
 * [进阶hoshino配置](https://github.com/sanshanya/hoshino_xcw/wiki/hoshino)
-* [go-cqhttp]
+* [go-cqhttp](https://ishkong.github.io/go-cqhttp-docs/)
 * [更新流程](https://github.com/sanshanya/hoshino_xcw/wiki/更新流程)
 * [常见问题](https://github.com/sanshanya/hoshino_xcw/wiki/常见问题)
