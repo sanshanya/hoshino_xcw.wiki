@@ -4,7 +4,7 @@
   * [配置go-cqhttp](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#配置go-cqhttp)
   * [配置hoshino](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#配置hoshino)
   * [启动方法](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#启动方法)
-  * [配置yobot(https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#配置yobot)
+  * [配置yobot](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#配置yobot)
   * [语音模块配置](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#语音模块配置)
   * [部署失败？](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#部署失败？)
 * [详细hoshino配置](https://github.com/sanshanya/hoshino_xcw/wiki/hoshino)
