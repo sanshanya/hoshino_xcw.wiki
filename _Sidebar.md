@@ -9,6 +9,6 @@
   * [部署失败？](https://github.com/sanshanya/hoshino_xcw/wiki/部署流程#部署失败？)
 * [详细hoshino配置](https://github.com/sanshanya/hoshino_xcw/wiki/hoshino)
 * [详细go-cqhttp](https://ishkong.github.io/go-cqhttp-docs/)
-* [更新日记](https://github.com/sanshanya/hoshino_xcw/wiki/更新日记)
 * [常见问题](https://github.com/sanshanya/hoshino_xcw/wiki/常见问题)
 * [拓展](https://github.com/sanshanya/hoshino_xcw/wiki/拓展)
+* [后续维护与更新](https://github.com/sanshanya/hoshino_xcw/wiki/后续维护与更新)
